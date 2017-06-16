@@ -15,20 +15,20 @@ The following is a list of 'test case' birds that should be tested against for v
 Band information is imported from the 'Transmitter actions' table.
 
 To filter it from the 'noise' of other non-band related actions, it is filtered by 'Action':
-* 'deployed' key 'action'
-* 'decommissioned' when band combo has been removed. Examples: queen pow pow and christmas
-* 'off kea' when band combo has been removed (and usually replaced). Examples: how (replaced bands)
-* '' ignore
-* 'transferred' ignore
-* 'power tested' ignore
-* 'sent for repot' ignore
-* 'tune' ignore
-* 'end of search effort' ignore
-* 'activated' ignore
-* 'finetune' ignore
-* 'mortality activated' ignore
-* 'created' ignore
-* 'power test' ignore
-* 'ordered' ignore
-* 'deactivated' ignore
-* '19/08/2015' ignore
+* **deployed** key 'action'
+* **decommissioned** when band combo has been removed. Examples: queen pow pow and christmas
+* **off kea** when band combo has been removed (and usually replaced). Examples: how (replaced bands)
+* **transferred** similar to above. Applies to birds Mosca, Titine, Kath, Yoda
+* *<blank>* ignore
+* **power tested** ignore
+* **sent for repot** ignore
+* **tune** ignore
+* **end of search effort** ignore
+* **activated** ignore
+* **finetune** ignore
+* **mortality activated** ignore
+* **created** ignore
+* **power test** ignore
+* **ordered** ignore
+* **deactivated** ignore
+* **19/08/2015** ignore
