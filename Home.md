@@ -38,3 +38,15 @@ To filter it from the 'noise' of other non-band related actions, it is filtered 
 
 NB: Some birds don't actually have bands! Example: Ana, Andrea, Patricia.
 Some of them appear to have a single metal band, and/or have carried transmitters in the past.
+
+## Birds with bands marked as 'off kea' statuses
+* Aguti: White U on Orange (replaced metal bands)
+* Bridget: Dead, no bands recorded
+* Ceejay: Dead, had bands replaced at one point
+* Franny: Unknown colour bands
+* Papa Gianol: Bands replaced
+* Pillsbury: Bands replaced
+* Wingnut: Dead, bands replaced
+* Wooldoor: old metal bands replaced with new metal bands
+* Xandir: replaced bands
+* Yang: dead, no bands recorded
