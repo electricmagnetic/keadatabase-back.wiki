@@ -20,6 +20,10 @@ Band information is imported from the 'Transmitter actions' table.
 The algorithm is designed to keep the most recent deployed/transferred band, irrespective if it was removed (e.g. for the purposes of historical sightings). 
 E.g. Christmas (Yellow  W on Blue Kahurangi) was found dead and the band removed, but it is still listed as having that band.
 
+Duplicates resolution – just remove the added text.
+
+Eddie has only one record, referring to a a decommissioned band combo. The word 'decommissioned' will just be ignored.
+
 To filter it from the 'noise' of other non-band related actions, it is filtered by 'Action':
 * **deployed** key 'action'
 * **decommissioned** when band combo has been removed. Examples: queen pow pow and christmas
