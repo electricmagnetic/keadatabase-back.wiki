@@ -64,3 +64,6 @@ Some of them appear to have a single metal band, and/or have carried transmitter
 * Christmas: dead, presumably removed
 * Eddie: dead, presumably removed
 * Yoda: alive, no bands recorded? weird.
+
+# Corrections for Josh/Corey
+Vince – Black Q White Waimakariri – missing 'on'
