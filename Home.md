@@ -9,10 +9,9 @@ The following is a list of 'test case' birds that should be tested against for v
 * How: old style, replaced with new style
 * George Moon: new style; no record of bands in 'bands' table
 * Christmas: bands 'decommissioned'
-
-"Virginia", "V-1239 Left Leg", "Kahurangi", "14/02/2014 00:00:00"            <- left leg?
-"Mountain Dasiy", "Black ◊ on Yellow", "Waimakariri", "13/01/2017 00:00:00"  <- spelt wrong?
-"Mosca" – had old combination, new combination 'transferred'.
+* Celmisia: Weirdly formatted band combo ('upside down')
+* Mountain Dasiy, Luciano: Diamond symbol (◊)
+* Pyramid: Divides symbol (÷)
 
 # Bands
 Band information is imported from the 'Transmitter actions' table.
