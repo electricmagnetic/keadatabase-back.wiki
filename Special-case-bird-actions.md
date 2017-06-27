@@ -50,8 +50,8 @@ Off kea
 * "Yellow/Pink - Metal/x Waimakariri" deployed to Yang on 2010-12-20 00:00:00
 * "Yellow/Pink - Metal/x Waimakariri" off kea to Yang on 2012-03-22 00:00:00
 
-Transferrred
-------------
+Decommissioned
+--------------
 
 ### Christmas:
 * "Yellow W on Blue Kahurangi" deployed to Christmas on 2011-12-20 00:00:00
