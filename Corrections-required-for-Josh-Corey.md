@@ -2,4 +2,6 @@ In addition to original email.
 
 * Wide Boy: Red E on White2 Waimakariri – needs space and changing to 'duplicate'
 * Vince: Black Q White Waimakariri – missing 'on'
-* Brendon: Blue. - needs . removed.
+* Brendon: Blue. - needs '.' removed.
+* Martha: White N on Green 2 - needs '2' replaced with 'duplicate'
+* William: White I and White N on Red - needs to be replaced with "White I on Red / White N on Red"
