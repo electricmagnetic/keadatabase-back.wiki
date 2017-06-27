@@ -5,3 +5,4 @@ In addition to original email.
 * Brendon: Blue. - needs '.' removed.
 * Martha: White N on Green 2 - needs '2' replaced with 'duplicate'
 * William: White I and White N on Red - needs to be replaced with "White I on Red / White N on Red"
+* Jam: /Metal - Yellow/Purple - needs to have an 'x' preceding /Metal (two locations)
