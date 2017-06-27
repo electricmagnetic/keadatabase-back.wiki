@@ -35,3 +35,6 @@ To filter it from the 'noise' of other non-band related actions, it is filtered 
 * **ordered** ignore
 * **deactivated** ignore
 * **19/08/2015** ignore
+
+NB: Some birds don't actually have bands! Example: Ana, Andrea, Patricia.
+Some of them appear to have a single metal band, and/or have carried transmitters in the past.
