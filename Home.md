@@ -12,6 +12,7 @@ The following is a list of 'test case' birds that should be tested against for v
 * Celmisia: Weirdly formatted band combo ('upside down')
 * Mountain Dasiy, Luciano: Diamond symbol (◊)
 * Pyramid: Divides symbol (÷)
+* Alf & Pollock: Same band combo, same area (White A on Blue Waimakariri) – Alf has 'White A on Blue Waimakariri duplicate'
 
 # Bands
 Band information is imported from the 'Transmitter actions' table.
