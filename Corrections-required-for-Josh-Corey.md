@@ -7,3 +7,4 @@ In addition to original email.
 * William: White I and White N on Red - needs to be replaced with "White I on Red / White N on Red"
 * Jam: /Metal - Yellow/Purple - needs to have an 'x' preceding /Metal (two locations)
 * Same issue as above with 'Green/Red - Metal/' and 'Purple/White - Metal/'
+* Tetra: needs uppercase letter in bird name
