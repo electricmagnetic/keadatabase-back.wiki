@@ -8,3 +8,6 @@ In addition to original email.
 * Jam: /Metal - Yellow/Purple - needs to have an 'x' preceding /Metal (two locations)
 * Same issue as above with 'Green/Red - Metal/' and 'Purple/White - Metal/'
 * Tetra: needs uppercase letter in bird name
+
+Bird name changes (find and replace all references):
+* Black N on White -> Kala
