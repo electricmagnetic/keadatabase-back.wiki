@@ -11,3 +11,4 @@ In addition to original email.
 
 Bird name changes (find and replace all references):
 * Black N on White -> Kala
+* Red M on White -> Hipi Pukepuke
