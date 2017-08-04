@@ -21,3 +21,4 @@ Birds added:
 * Whakatoi (Yellow R on Blue): added; duplicate band combo with Trevor
 * Kerewa (Red J on White): added
 * Tuhura (Yellow G on Black): added
+* Valerie (Yellow : on Black): added
