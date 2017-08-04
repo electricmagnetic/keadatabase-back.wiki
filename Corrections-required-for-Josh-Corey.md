@@ -1,5 +1,6 @@
 In addition to original email.
 
+Consistency changes:
 * Wide Boy: Red E on White2 Waimakariri – needs space and changing to 'duplicate'
 * Vince: Black Q White Waimakariri – missing 'on'
 * Brendon: Blue. - needs '.' removed.
@@ -12,3 +13,6 @@ In addition to original email.
 Bird name changes (find and replace all references):
 * Black N on White -> Kala
 * Red M on White -> Hipi Pukepuke
+
+Misc:
+* Corrected Cotswold Birthday to: 01/01/2017 (from 01/01/2013)
