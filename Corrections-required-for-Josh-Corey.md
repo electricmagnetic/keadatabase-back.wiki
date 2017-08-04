@@ -16,3 +16,8 @@ Bird name changes (find and replace all references):
 
 Misc:
 * Corrected Cotswold Birthday to: 01/01/2017 (from 01/01/2013)
+
+Birds added:
+* Whakatoi (Yellow R on Blue): added; duplicate band combo with Trevor
+* Kerewa (Red J on White): added
+* Tuhura (Yellow G on Black): added
