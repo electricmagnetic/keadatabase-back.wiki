@@ -16,6 +16,7 @@ Bird name changes (find and replace all references):
 
 Misc:
 * Corrected Cotswold Birthday to: 01/01/2017 (from 01/01/2013)
+* Andrew: Alive -> Dead (electrocuted)
 
 Birds added:
 * Whakatoi (Yellow R on Blue): added; duplicate band combo with Trevor
