@@ -17,6 +17,7 @@ Bird name changes (find and replace all references):
 Misc:
 * Corrected Cotswold Birthday to: 01/01/2017 (from 01/01/2013)
 * Andrew: Alive -> Dead (electrocuted)
+* Opawa: Alive -> Dead (electrocuted)
 
 Birds added:
 * Whakatoi (Yellow R on Blue): added; duplicate band combo with Trevor
@@ -24,3 +25,9 @@ Birds added:
 * Tuhura (Yellow G on Black): added
 * Valerie (Yellow : on Black): added
 * BlackROnYellow: added (temporarily)
+
+Others (not modified on database):
+* V-0635 (Yellow D on Black): dead (traffic, Porters)
+* V-xxxx (Black 7 on Grey): dead (traffic, DC)
+* Unbanded: dead (traffic, DC)
+* Unbanded: dead (traffic, rock shelter)
