@@ -25,6 +25,8 @@ Birds added:
 * Tuhura (Yellow G on Black): added
 * Valerie (Yellow : on Black): added
 * BlackROnYellow: added (temporarily)
+* Keorangi (White F on Green): added
+* Geddy Lee (Black G on White): added
 
 Others (not modified on database):
 * V-0635 (Yellow D on Black): dead (traffic, Porters)
