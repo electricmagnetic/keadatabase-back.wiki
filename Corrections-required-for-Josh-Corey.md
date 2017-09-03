@@ -15,9 +15,10 @@ Bird name changes (find and replace all references):
 * Red M on White -> Hipi Pukepuke
 
 Misc:
-* Corrected Cotswold Birthday to: 01/01/2017 (from 01/01/2013)
+* Corrected Cotswold birthday to: 01/01/2017 (from 01/01/2013)
 * Andrew: Alive -> Dead (electrocuted)
 * Opawa: Alive -> Dead (electrocuted)
+* Tick Tock: band replaced (Red E on White -> Black P on Grey)
 
 Birds added:
 * Whakatoi (Yellow R on Blue): added; duplicate band combo with Trevor
