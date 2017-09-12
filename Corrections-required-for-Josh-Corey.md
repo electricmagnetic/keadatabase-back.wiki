@@ -30,6 +30,8 @@ Birds added:
 * Geddy Lee (Black G on White): added
 * Iwa (Black 9 on White): added
 * Elvis (Black * on White): added
+* Kearl (Black H on Yellow): added
+* Percy (Black R on Yellow): added
 
 Others (not modified on database):
 * V-0635 (Yellow D on Black): dead (traffic, Porters)
