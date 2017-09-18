@@ -32,6 +32,7 @@ Birds added:
 * Elvis (Black * on White): added
 * Kearl (Black H on Yellow): added
 * Percy (Black R on Yellow): added
+* Huft Tuft (Yellow 5 on Blue): added
 
 Others (not modified on database):
 * V-0635 (Yellow D on Black): dead (traffic, Porters)
