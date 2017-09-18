@@ -38,3 +38,6 @@ Others (not modified on database):
 * V-xxxx (Black 7 on Grey): dead (traffic, DC)
 * Unbanded: dead (traffic, DC)
 * Unbanded: dead (traffic, rock shelter)
+
+Others (unsure):
+* Daktari: dead
