@@ -33,6 +33,7 @@ Birds added:
 * Kearl (Black H on Yellow): added
 * Percy (Black R on Yellow): added
 * Huff Tuft (Yellow 5 on Blue): added
+* All Willowbank and Orana Park birds with bands: added
 
 Others (not modified on database):
 * V-0635 (Yellow D on Black): dead (traffic, Porters)
@@ -41,4 +42,4 @@ Others (not modified on database):
 * Unbanded: dead (traffic, rock shelter)
 
 Others (unsure):
-* Daktari: dead
+* Daktari: dead (duplication issues with Mud?)
