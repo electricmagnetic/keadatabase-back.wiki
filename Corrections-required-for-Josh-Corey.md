@@ -34,6 +34,7 @@ Birds added:
 * Percy (Black R on Yellow): added
 * Huff Tuft (Yellow 5 on Blue): added
 * All Willowbank and Orana Park birds with bands: added
+* Spark (White Z on Brown): added
 
 Others (not modified on database):
 * V-0635 (Yellow D on Black): dead (traffic, Porters)
